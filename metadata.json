@@ -1,0 +1,6 @@
+{
+  "name": "NK Wood",
+  "description": "Timber yard CFT/CBM calculator, stock inventory, GST billing, and AI vision inspection workbench.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
